@@ -1,0 +1,13 @@
+{
+  "newUser": {
+    "gender": "Female",
+    "firstName": "Zoe",
+    "lastName": "Kim",
+    "email": "zoekim@example.com",
+    "password": "Password123"
+  },
+    "existingUser": {
+    "email": "zokhan1234@test.com",
+    "password": "zo1234"
+  }
+}
